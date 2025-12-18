@@ -1,0 +1,5 @@
+export const CRYPTO_SYMBOLS = [
+    'BINANCE:ETHUSDC',
+    'BINANCE:ETHUSDT',
+    'BINANCE:ETHBTC'
+];
